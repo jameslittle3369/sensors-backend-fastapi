@@ -14,6 +14,7 @@ from app.models.hvac import HvacZone, HvacZoneLog
 from app.models.ikea import IkeaDevice, IkeaDeviceLog
 from app.models.photo_uvmeter import PhotoUvmeter, PhotoUvmeterLog
 from app.models.raingauge import RainGauge, RainGaugeLog
+from app.models.rtl433 import Rtl433Packet
 from app.models.ring import RingDevice, RingDeviceLog
 from app.models.spa import Spa, SpaLog
 from app.models.thermohygrometer import ThermoHygrometer, ThermoHygrostatLog
@@ -45,6 +46,7 @@ __all__ = [
     "RainGaugeLog",
     "RingDevice",
     "RingDeviceLog",
+    "Rtl433Packet",
     "Spa",
     "SpaLog",
     "ThermoHygrometer",
