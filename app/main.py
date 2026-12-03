@@ -22,6 +22,7 @@ from app.routers import (
     thermometers,
     tstats,
     users,
+    waterheater,
 )
 
 app = FastAPI(title="sensors-backend-fastapi")
@@ -50,3 +51,4 @@ app.include_router(spa.router, prefix="/v1")
 app.include_router(alarm.router, prefix="/v1")
 app.include_router(almanac.router, prefix="/v1")
 app.include_router(rtl433.router, prefix="/v1")
+app.include_router(waterheater.router, prefix="/v1")
