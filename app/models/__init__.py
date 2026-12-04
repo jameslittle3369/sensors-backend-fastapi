@@ -1,6 +1,9 @@
 from app.models.alarm import (
+    AlarmCidEvent,
+    AlarmKeypadLog,
     AlarmPartition,
     AlarmPartitionLog,
+    AlarmTpiMessage,
     AlarmTroubleLog,
     AlarmZone,
     AlarmZoneLog,
@@ -26,8 +29,11 @@ from app.models.waterheater import WaterHeater, WaterHeaterLog
 __all__ = [
     "AQLog",
     "AQSensor",
+    "AlarmCidEvent",
+    "AlarmKeypadLog",
     "AlarmPartition",
     "AlarmPartitionLog",
+    "AlarmTpiMessage",
     "AlarmTroubleLog",
     "AlarmZone",
     "AlarmZoneLog",
