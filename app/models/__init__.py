@@ -16,6 +16,7 @@ from app.models.energy import EnergyCircuit, EnergyCircuitLog
 from app.models.hvac import HvacZone, HvacZoneLog
 from app.models.ikea import IkeaDevice, IkeaDeviceLog
 from app.models.photo_uvmeter import PhotoUvmeter, PhotoUvmeterLog
+from app.models.propane import PropaneTank, PropaneTankLog, PropaneTankPacket
 from app.models.raingauge import RainGauge, RainGaugeLog
 from app.models.rtl433 import Rtl433Packet
 from app.models.ring import RingDevice, RingDeviceLog
@@ -49,6 +50,9 @@ __all__ = [
     "IkeaDeviceLog",
     "PhotoUvmeter",
     "PhotoUvmeterLog",
+    "PropaneTank",
+    "PropaneTankLog",
+    "PropaneTankPacket",
     "RainGauge",
     "RainGaugeLog",
     "RingDevice",
