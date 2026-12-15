@@ -25,6 +25,13 @@ from app.models.thermohygrometer import ThermoHygrometer, ThermoHygrostatLog
 from app.models.token import Token
 from app.models.tstat import Thermometer, TstatLog
 from app.models.user import User
+from app.models.water_softener import (
+    WaterSoftener,
+    WaterSoftenerAlert,
+    WaterSoftenerLog,
+    WaterSoftenerPacket,
+    WaterSoftenerRegeneration,
+)
 from app.models.waterheater import WaterHeater, WaterHeaterLog
 
 __all__ = [
@@ -67,5 +74,10 @@ __all__ = [
     "TstatLog",
     "User",
     "WaterHeater",
+    "WaterSoftener",
+    "WaterSoftenerAlert",
+    "WaterSoftenerLog",
+    "WaterSoftenerPacket",
+    "WaterSoftenerRegeneration",
     "WaterHeaterLog",
 ]

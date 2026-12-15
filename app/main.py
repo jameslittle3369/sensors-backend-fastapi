@@ -23,6 +23,7 @@ from app.routers import (
     tstats,
     users,
     propane,
+    water_softener,
     waterheater,
 )
 
@@ -53,4 +54,5 @@ app.include_router(alarm.router, prefix="/v1")
 app.include_router(almanac.router, prefix="/v1")
 app.include_router(rtl433.router, prefix="/v1")
 app.include_router(propane.router, prefix="/v1")
+app.include_router(water_softener.router, prefix="/v1")
 app.include_router(waterheater.router, prefix="/v1")
